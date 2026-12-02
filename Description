@@ -1,0 +1,50 @@
+# 🏔️ Voir le Mont Blanc depuis la France
+
+Application cartographique interactive permettant d'explorer **37 points de vue en France métropolitaine** d'où le sommet du Mont Blanc (4 806 m) est observable — depuis les belvédères alpins immédiats jusqu'aux points de vue lointains comme **Dijon**, les **Vosges**, le **Massif central** ou le **Mont Ventoux**.
+
+L'outil combine le calcul géodésique des lignes de visée et une couche complète d'infrastructures de transport pour préparer l'accès multimodal à chaque site.
+
+---
+
+## ✨ Fonctionnalités principales
+
+### 1. Analyse de visibilité & Géodésie
+* **37 belvédères répertoriés et classés** par fréquence d'observation :
+  * 🟢 **Fréquente** (massif du Mont-Blanc, Aravis, Bauges, bassin annécien…)
+  * 🟡 **Occasionnelle / par temps clair** (Jura, Bugey, Chartreuse, Belledonne, Bourgogne…)
+  * 🔴 **Rare / exceptionnelle** (Côte dijonnaise, Vosges, Pilat, Puy de Dôme, Mont Ventoux…)
+* **Cônes de champ de vision géodésiques** orientés dynamiquement vers le sommet du Mont Blanc (`45.8326° N, 6.8652° E`) avec calcul de la distance orthodromique (formule de Haversine), de l'azimut en degrés et de l'orientation cardinale.
+* **Réglages temps réel** de la portée (10 à 60 km) et de l'angle d'ouverture des cônes de visée.
+* **Anneaux de distance** concentriques autour du sommet (50 km, 100 km, 200 km, 300 km).
+
+### 2. Accessibilité multimodale & Réseaux de transport
+* **Calques de réseaux superposables** sur la carte :
+  * 🚆 **Réseau ferroviaire** : 10 grands corridors (LGV Sud-Est, Dijon–Lausanne, Haut-Bugey, Sillon Alpin, Mont-Blanc Express, etc.) avec rendu double voie.
+  * 🛣️ **Autoroutes** (13 axes majeurs) et **Routes nationales** (9 axes).
+  * 🚲 **Voies vélos & Véloroutes** (9 itinéraires cyclables structurants).
+  * 🚉 **28 gares principales** (TGV / TER) et **16 aires de repos / de service**.
+* **Temps de parcours sur voiries** : affichage optionnel de badges indiquant la distance, le temps de trajet estimé et la vitesse moyenne directement au centre de chaque tronçon (rail, route, piste cyclable).
+* **Fiches Mobilité dédiées** pour chaque belvédère : gare d'accès, temps de trajet en train/voiture, itinéraire cyclable, aire de repos recommandée et temps d'approche finale.
+
+### 3. Interface & Cartographie
+* **Thème sombre optimisé** par défaut (*CartoDB Dark Matter*) pour faire ressortir les cônes de visée et les réseaux, avec bascule instantanée vers 3 autres fonds de carte gratuits et **sans clé API** (*Esri Dark Gray*, *Esri Topo Relief*, *CartoDB Positron*).
+* **Filtrage rapide** par fréquence de visibilité et **recherche instantanée** par nom de sommet, massif ou ville.
+* **Design responsive** adapté aux écrans desktop et mobiles.
+
+---
+
+## 🛠️ Stack technique
+
+* **HTML5 / CSS3 / JavaScript (Vanilla ES6+)** — architecture autonome dans un unique fichier `index.html`, sans bundler ni dépendance backend.
+* **[Leaflet.js 1.9.4](https://leafletjs.com/)** — moteur cartographique interactif, tracés géodésiques et gestion des calques vectoriels.
+* **Fonds de carte ouverts** : CartoDB, Esri et données OpenStreetMap.
+
+---
+
+## 🚀 Utilisation
+
+Aucune installation n'est requise :
+
+1. Cloner le dépôt :
+   ```bash
+   git clone [https://github.com/votre-utilisateur/voir-le-mont-blanc.git](https://github.com/votre-utilisateur/voir-le-mont-blanc.git)
